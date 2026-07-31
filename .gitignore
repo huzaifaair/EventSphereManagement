@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+playwright-report/
+test-results/
+tmp/
+*.log
+.mongodb-data/
+.mongodb-logs/
+tools/mongodb/

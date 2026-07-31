@@ -1,0 +1,171 @@
+{
+  "input": "C:\\Users\\newst\\OneDrive\\Desktop\\EventSphere Managment\\docs\\EventSphere_Complete_Project_Documentation.docx",
+  "fonts_by_char_count": {
+    "Calibri": 35511,
+    "Consolas": 1710
+  },
+  "direct_run_formatting_runs": 999,
+  "direct_paragraph_formatting_paragraphs": 864,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "COMPLETE PROJECT DOCUMENTATION",
+      "style": "Normal"
+    },
+    {
+      "para_index": 2,
+      "text": "EventSphere Management",
+      "style": "Normal"
+    },
+    {
+      "para_index": 254,
+      "text": "END OF DOCUMENT",
+      "style": "Normal"
+    },
+    {
+      "para_index": 255,
+      "text": "Field",
+      "style": "Normal"
+    },
+    {
+      "para_index": 256,
+      "text": "Value",
+      "style": "Normal"
+    },
+    {
+      "para_index": 257,
+      "text": "Document",
+      "style": "Normal"
+    },
+    {
+      "para_index": 259,
+      "text": "Version",
+      "style": "Normal"
+    },
+    {
+      "para_index": 261,
+      "text": "Prepared for",
+      "style": "Normal"
+    },
+    {
+      "para_index": 263,
+      "text": "Scope",
+      "style": "Normal"
+    },
+    {
+      "para_index": 265,
+      "text": "Source basis",
+      "style": "Normal"
+    },
+    {
+      "para_index": 267,
+      "text": "Status",
+      "style": "Normal"
+    },
+    {
+      "para_index": 270,
+      "text": "Section",
+      "style": "Normal"
+    },
+    {
+      "para_index": 271,
+      "text": "Coverage",
+      "style": "Normal"
+    },
+    {
+      "para_index": 304,
+      "text": "Quality area",
+      "style": "Normal"
+    },
+    {
+      "para_index": 305,
+      "text": "Verified result",
+      "style": "Normal"
+    },
+    {
+      "para_index": 306,
+      "text": "Evidence",
+      "style": "Normal"
+    },
+    {
+      "para_index": 332,
+      "text": "Requirement",
+      "style": "Normal"
+    },
+    {
+      "para_index": 333,
+      "text": "Delivered behavior",
+      "style": "Normal"
+    },
+    {
+      "para_index": 334,
+      "text": "Primary implementation",
+      "style": "Normal"
+    },
+    {
+      "para_index": 335,
+      "text": "Status",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "COMPLETE PROJECT DOCUMENTATION",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "EventSphere Management",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "End-to-end MERN event and expo management platform",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "Functional specification | Technical architecture | User workflows | API | Database | Testing | Operations",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "COMPLETE PROJECT DOCUMENTATION",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "EventSphere Management",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "run_text": "End-to-end MERN event and expo management platform",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "Functional specification | Technical architecture | User workflows | API | Datab",
+        "style": "Normal"
+      },
+      {
+        "para_index": 7,
+        "run_text": "Version 1.0  |  Prepared 31 July 2026  |  Project status: locally verified",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

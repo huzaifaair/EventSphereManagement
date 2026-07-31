@@ -1,0 +1,29 @@
+{
+  "name": "eventsphere-management",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "mongo:start": "node scripts/start-local-mongo.mjs",
+    "mongo:check": "node scripts/check-mongo.mjs",
+    "dev": "concurrently -n mongo,api,web -c yellow,magenta,cyan \"npm run mongo:start\" \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:api:mongo": "concurrently -n mongo,api -c yellow,magenta \"npm run mongo:start\" \"npm run dev -w server\"",
+    "dev:memory": "concurrently -n api,web -c magenta,cyan \"cross-env USE_MEMORY_DB=true npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server && npm run test -w client",
+    "test:api": "npm run test:api -w server",
+    "test:api:mongo": "npm run test:api:mongo -w server",
+    "test:load": "node scripts/load-smoke.mjs",
+    "test:e2e": "cross-env VITE_API_URL=http://127.0.0.1:5001/api npm run build -w client && playwright test",
+    "test:all": "npm test && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "concurrently": "^9.2.0",
+    "cross-env": "^10.0.0"
+  }
+}
